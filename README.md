@@ -38,7 +38,7 @@ AI Recruiter Agency uses a pipeline of specialized AI agents to automate the rec
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd ai-recruiter-agency/new_implementation
+   cd ai_recruiter_agency
    ```
 
 2. **Install dependencies**:
@@ -98,22 +98,39 @@ Access the web interface at: http://localhost:8501
 ### Directory Structure
 
 ```
-new_implementation/
+ai_recruiter_agency/
+├── agents/             # AI agent implementations
+│   ├── __init__.py
+│   ├── analyzer_agent.py
+│   ├── extractor_agent.py
+│   ├── matcher_agent.py
+│   ├── orchestrator_agent.py
+│   ├── recommender_agent.py
+│   └── screener_agent.py
+├── config/             # Configuration management
+│   ├── __init__.py
+│   └── settings.py
+├── core/               # Core utilities and base classes
+│   ├── __init__.py
+│   ├── base_agent.py
+│   └── logger.py
+├── database/           # SQLite database and schema
+│   ├── __init__.py
+│   ├── database.py
+│   └── schema.sql
+├── exceptions/         # Custom exceptions
+│   ├── __init__.py
+│   └── custom_exceptions.py
 ├── input_data/          # Place PDF resumes here
 ├── output_data/         # Results are saved here
-├── logs/               # Application logs
-├── database/           # SQLite database and schema
-├── config/             # Configuration management
-├── core/               # Core utilities and base classes
-├── agents/             # AI agent implementations
-├── database/           # Database models and operations
-├── exceptions/         # Custom exceptions
-├── main.py             # Main entry point
-├── cli.py              # CLI interface
-├── web.py              # Web interface
-├── requirements.txt    # Python dependencies
 ├── .env.example        # Example environment configuration
-└── .gitignore         # Git ignore rules
+├── .gitignore         # Git ignore rules
+├── cli.py              # CLI interface
+├── LICENSE
+├── main.py             # Main entry point
+├── README.md           # This file
+├── requirements.txt    # Python dependencies
+└── web.py              # Web interface
 ```
 
 ### Input/Output
