@@ -1,5 +1,16 @@
 # AI Recruiter Agency
 
+[![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Ollama](https://img.shields.io/badge/Ollama-LLM-000000?logo=ollama)](https://ollama.ai/)
+[![SQLite](https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![OpenAI](https://img.shields.io/badge/OpenAI%20Compatible-412991?logo=openai&logoColor=white)](https://openai.com/)
+[![AI Agents](https://img.shields.io/badge/AI%20Agents-Multi--Agent-brightgreen)](AGENTS.md)
+[![PDF](https://img.shields.io/badge/PDF-Processing-red?logo=adobeacrobatreader)](https://pdfminersix.readthedocs.io/)
+[![Async](https://img.shields.io/badge/Async-Python-blueviolet)](https://docs.python.org/3/library/asyncio.html)
+[![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-brightgreen)](#-contributing)
+
 An intelligent recruitment analysis system powered by AI agents. This system processes resumes, analyzes candidate profiles, matches them with job positions, and provides hiring recommendations using a multi-agent architecture.
 
 ## Overview
